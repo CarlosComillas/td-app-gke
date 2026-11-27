@@ -14,9 +14,7 @@ spec:
     spec:
       containers:
       - name: python-appgke
-        image: gcr.io/icai2025/python-appgke:latest
+        image: us-central1-docker.pkg.dev/devops-labs-516017/python-appgke/python-appgke:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5000
-
-
